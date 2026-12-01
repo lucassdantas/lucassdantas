@@ -39,7 +39,7 @@ const lucas = {
 ## 🌱 What I'm currently doing
 
 - 💻 **Full-Stack & AI Developer at RD Exclusive** (remote): web apps, AI integrations and e-commerce for dozens of clients
-- ⚡ Rebuilt a corporate website from WordPress into hand-written code: **−50% LCP** for real mobile users and a **100/100** desktop performance score
+- ⚡ Rebuilt a corporate website from WordPress into hand-written code: a **100/100** desktop performance score, **98** on mobile and a **0.6 s LCP** on desktop
 - 🛒 Turned loose code snippets on an e-commerce store into a tested plugin, bringing **homepage TTFB from ~2 s to ~165 ms (−92%)**
 - 💳 Built a **WooCommerce credit-card payment method** integrated with a bank, with card data never touching the store's server
 - ✅ Wrote **474 automated tests** that run in ~5 s and set up GitHub Actions deployment with automatic rollback
