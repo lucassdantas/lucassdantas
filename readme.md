@@ -39,7 +39,7 @@ const lucas = {
 ## 🌱 O que faço atualmente
 
 - 💻 **Desenvolvedor Full-Stack & IA na RD Exclusive** (remoto): aplicações web, integrações com IA e e-commerces para dezenas de clientes
-- ⚡ Refiz um site institucional de WordPress para código próprio: **LCP −50%** para usuários reais no celular e **nota 100** de performance no desktop
+- ⚡ Refiz um site institucional de WordPress para código próprio: **nota 100** de performance no desktop e **98** no celular, com **LCP de 0,6 s** no desktop
 - 🛒 Transformei snippets soltos de um e-commerce em um plugin testado, derrubando o **TTFB da home de ~2 s para ~165 ms (−92%)**
 - 💳 Desenvolvi um **meio de pagamento por cartão para WooCommerce** integrado a um banco, sem o cartão passar pelo servidor da loja
 - ✅ Escrevi **474 testes automatizados** que rodam em ~5 s e montei deploy no GitHub Actions com rollback automático
